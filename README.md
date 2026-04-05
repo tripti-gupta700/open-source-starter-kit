@@ -25,11 +25,11 @@
 
 ## 🤔 Why does this repo exist?
 
-You've seen it. Someone's GitHub is full of green squares. Recruiters are sliding into their DMs. And you're sitting there with an empty profile wondering *"how do I even start?"*
+You’ve seen it—someone’s GitHub is full of green squares. Recruiters are sliding into their DMs. And you’re sitting there with an empty profile, wondering, “How do I even start?”
 
-Here's the truth: **open source isn't hard. Starting is.**
+Here’s the truth: **open source isn't hard. Starting is.**
 
-This repo removes that excuse. Everything is laid out — the issues, the steps, the structure. All you need to do is show up.
+This repo removes that excuse. Everything is laid out—the issues, the steps, and the structure. All you need to do is show up.
 
 ---
 
@@ -71,6 +71,7 @@ Click the **Fork** button at the top right of this page.
 
 ### Step 2 — Clone your fork
 ```bash
+
 git clone https://github.com/YOUR_USERNAME/open-source-starter-kit.git
 cd open-source-starter-kit
 ```
@@ -90,7 +91,7 @@ git add .
 git commit -m "feat: add bubble sort solution in Python"
 ```
 
-> 📝 **Commit message format:**
+>  **📝 Commit message format:**
 > - `feat:` → new solution or feature
 > - `fix:` → bug fix
 > - `docs:` → documentation update
@@ -127,7 +128,7 @@ Before raising a PR, make sure:
 - [ ] You followed the folder structure
 - [ ] Your branch name is descriptive
 - [ ] You filled in the PR template completely
-- [ ] You haven't touched files unrelated to your issue
+- [ ] You haven’t modified files unrelated to your issue
 
 ---
 
@@ -147,13 +148,13 @@ This is a beginner-friendly space. Be kind, be helpful, be patient.
 
 - No gatekeeping. Everyone starts somewhere.
 - Review others' PRs constructively.
-- Ask questions — there are no dumb ones here.
+- Ask questions—there are no dumb ones here.
 
 ---
 
 ## 📬 Connect with Me
 
-Made this for you. Come say hi.
+Made this for you—come say hi.
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/tripti.builds/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tripti-gupta-1226a129a/)
