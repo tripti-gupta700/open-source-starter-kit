@@ -139,6 +139,10 @@ Before raising a PR, make sure:
 
 *Your face could be here. Raise a PR.*
 
+## 👩‍💻 Contributors
+
+- Harshini
+
 ---
 
 ## 📜 Code of Conduct
