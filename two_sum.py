@@ -21,7 +21,7 @@ def two_sum(nums, target):
             return [seen[complement], i]
         seen[num] = i
 
-    return []  # no solution found
+    raise ValueError("No two sum solution")
 
 
 # ---- Test Cases ----
