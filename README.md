@@ -141,6 +141,24 @@ Before raising a PR, make sure:
 
 ---
 
+## ⚠️ Note on Placeholder URLs
+
+The README currently contains placeholder values:
+
+- `YOUR_USERNAME`
+- `YOUR_REPO`
+
+These appear in:
+- Clone command
+- Badge links
+- Contributors section
+
+These should be replaced with actual values:
+- `tripti-gupta700` (username)
+- `open-source-starter-kit` (repo name)
+
+---
+
 ## 📜 Code of Conduct
 
 This is a beginner-friendly space. Be kind, be helpful, be patient.
