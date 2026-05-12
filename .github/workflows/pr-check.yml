@@ -1,0 +1,41 @@
+name: PR Validation
+
+# Runs automatically on every Pull Request targeting main branch
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      # Step 1: Checkout the repository code
+      - name: Checkout code
+        uses: actions/checkout@v3
+        with:
+          fetch-depth: 0
+
+      # Step 2: Set up Python environment
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.x'
+
+      # Step 3: Install pyflakes linter
+      - name: Install pyflakes
+        run: pip install pyflakes
+
+      # Step 4: Only run pyflakes if .py files were changed in this PR
+      # This prevents errors when PRs contain only Java/docs/other files
+      - name: Run pyflakes only if Python files changed
+        run: |
+          # Get list of changed .py files compared to main branch
+          files=$(git diff --name-only origin/main | grep '\.py$' || true)
+          if [ -n "$files" ]; then
+            # Python files found - run pyflakes linter
+            pyflakes $files
+          else
+            # No Python files - skip linting gracefully
+            echo "No Python files changed, skipping pyflakes."
+          fi
